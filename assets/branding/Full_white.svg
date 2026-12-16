@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="380" viewBox="0 0 1500 380">
+  <title>SWD Construction - Reversed Lockup on Dark</title>
+  <rect x="0" y="0" width="1500" height="380" fill="#232323"/>
+  <!-- Icon, left - white/grey on dark -->
+  <g>
+    <rect x="240" y="0" width="200" height="12" fill="#FFC400"/>
+    <rect x="240" y="12" width="200" height="108" fill="#FFFFFF"/>
+    <rect x="120" y="130" width="194" height="120" fill="#FFFFFF"/>
+    <rect x="320" y="130" width="194" height="120" fill="#B8B8B8"/>
+    <rect x="0" y="260" width="194" height="120" fill="#B8B8B8"/>
+    <rect x="203" y="260" width="194" height="120" fill="#B8B8B8"/>
+    <rect x="406" y="260" width="194" height="120" fill="#B8B8B8"/>
+  </g>
+  <!-- Wordmark, right -->
+  <text x="660" y="240" font-family="Arial Black, Helvetica, Arial, sans-serif" font-size="280" font-weight="900" letter-spacing="-8" fill="#FFFFFF">SWD</text>
+  <text x="668" y="330" font-family="Arial, Helvetica, sans-serif" font-size="62" font-weight="700" letter-spacing="22" fill="#B8B8B8">CONSTRUCTION</text>
+</svg>
